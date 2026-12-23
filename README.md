@@ -26,5 +26,6 @@ I'm drawn to problems where correctness and craft both matter: stateful interact
 Most of my work over the last few years lives in private repos at Nuna and Mastery Coding, so there isn't much public code here. Happy to walk through architecture, tradeoffs, and the things that broke in conversation.
 
 ## 🌐 Find Me
+- [Portfolio](https://josemartinez.app)
 - [LinkedIn](https://www.linkedin.com/in/jose-martinez-517a29149)
 - [Email](mailto:josmmartinez94@gmail.com)

@@ -15,14 +15,15 @@ I'm drawn to problems where correctness and craft both matter: stateful interact
 
 ## 📈 Highlights
 - Built an in-browser code editor and rich-text authoring tools for a compliance-critical education platform.
-- Won Nuna's company-wide hackathon with an LLM-powered prot-patient calls into structured care goals, then wired it into a production feature.
-- Shipped a cross-system identity-verification integration eluation through production launch, spanning a mobile app anda JVM backend.
-- Built clinical time-in-range visualizations and drove the act that shaped the underlying data model.
+- Won Nuna's company-wide hackathon with a team prototype that used an LLM to turn provider-patient calls into structured care goals.
+- Led engineering on a patient identity-verification integration, from vendor cost comparison through production launch, spanning a mobile app and a JVM backend.
+- Built clinical glucose charts (time in range, summary metrics, 24-hour profile) with unit tests and honest handling of sparse data.
+- Created and taught React and Next.js training for other engineers.
 - Led a TypeScript migration and Next.js re-architecture, and established the review and mentorship practices that cut production issues by 30%.
 - Secured district approvals (NY & LAUSD) by leading engineering compliance efforts.
 
 ## 📦 About this profile
-Most of my work over the last few years lives in private repos at Nuna and Mastery Coding, so there isn't much public code here. Happy to walk through architecture, tradeoffs, and the things and the things that broke in conversation.
+Most of my work over the last few years lives in private repos at Nuna and Mastery Coding, so there isn't much public code here. Happy to walk through architecture, tradeoffs, and the things that broke in conversation.
 
 ## 🌐 Find Me
 - [LinkedIn](https://www.linkedin.com/in/jose-martinez-517a29149)
